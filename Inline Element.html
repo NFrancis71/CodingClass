@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Block level and Inline Elements</title>
+        <style>
+            .container{
+               display: flex;
+               gap: 40px;
+                
+            }
+            .d{
+                height: 200px;
+                width: 200px;
+                border: 5px solid black;
+                background-color: lightslategrey;
+                display: inline-block;
+                padding: 10px;
+                
+            }
+            a{
+                display: block;
+            }
+            .blog{
+                display: flex;
+                width: 200px;
+                height: 200px;
+                border-radius: 10px;
+                background-color: lightslategrey;
+                padding: 10px;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="container">
+       <div class="d">
+        div 1
+        </div>
+        <div class="d">
+        div 2
+        </div>
+        <div class="d">
+        div 3
+        </div>
+        </div>
+        <a href="#">link 1</a>
+        <a href="#">link 2</a>
+        <a href="#">link 3</a>
+    </body>
